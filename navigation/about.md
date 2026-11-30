@@ -84,18 +84,18 @@ Flags are made using Wikipedia images
 Here is what I did at those places
 
 - 🏠 San Diego CA, my home
-- ⛰️ Rocky Mountains, national park
-- 🌋 Yellow Stone, national park
+- ⛰️ Rocky Mountains US, national park
+- 🌋 Yellow Stone US, national park
 - ⚕️ Senegal, voulenteering trip
-- 🏫 East Coast, visiting colleges
+- 🏫 East Coast US, visiting colleges
 - 🛳️ China, cruise
+There are probably other places, but I've forgotten
 
 ### Culture, Family, and Fun
 
-Everything for me, as for many others, revolves around family and faith.
+I'm not a very cultural person, but most of my culture circles around family and learning chinese
 
-- My mother told me that I was Danish, English. and Irish, here is my researched [family tree]({{site.baseurl}}/images/about/familytree.png)
-- My family is pretty big as I have been married twice, my 1st wife passed away.  We have had 5 kids, 4 adopted by me, 1 biological.  Plus, there are three grandkids.  My name to my grandkids is Abuilito.
+- Most of my extended family is in China, only my grandma, mom, dad, and sister are at home.
 - The gallery of pics has some of my family, fun, culture and faith memories.
 
 <comment>
