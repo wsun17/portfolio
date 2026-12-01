@@ -96,7 +96,7 @@ There are probably other places, but I've forgotten
 I'm not a very cultural person, but most of my culture circles around family and learning chinese
 
 - Most of my extended family is in China, only my grandma, mom, dad, and sister are at home.
-- The gallery of pics has some of my family, fun, culture and faith memories.
+- The gallery of pics are from various points in my life.
 
 <comment>
 Gallery of Pics
