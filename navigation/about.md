@@ -4,18 +4,13 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - missionary.jpg
-  - john_tamara.jpg
-  - tamara_fam.jpg
-  - surf.jpg
-  - john_lora.jpg
-  - lora_fam.jpg
-  - lora_fam2.jpg
-  - pj_party.jpg
-  - trent_family.png
-  - claire.jpg
-  - grandkids.jpg
-  - farm.jpg
+  - chair.jpg
+  - eating.jpg
+  - halloween.jpg
+  - harvard.jpg
+  - pier.jpg
+  - strawberry.jpg
+
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -89,7 +84,16 @@ Here is what I did at those places
 - ⚕️ Senegal, voulenteering trip
 - 🏫 East Coast US, visiting colleges
 - 🛳️ China, cruise
+
 There are probably other places, but I've forgotten
+
+### Hobbies
+
+What I do in my free time:
+
+ - 💻 Coding (Python)
+ - 👾 Playing games
+ - ⚡ Electronics
 
 ### Culture, Family, and Fun
 
