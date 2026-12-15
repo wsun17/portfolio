@@ -1,8 +1,8 @@
-import GameEnvBackground from '/assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import PlayerDriver from '/assets/js/GameEnginev1.1/essentials/PlayerDriver.js';
-import LapRace from '/assets/js/GameEnginev1.1/essentials/LapRace.js';
-import Character from '/assets/js/GameEnginev1.1/essentials/Character.js';
-import SplineBarrier from '/assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
+import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
+import PlayerDriver from '@assets/js/GameEnginev1.1/essentials/PlayerDriver.js';
+import LapRace from '@assets/js/GameEnginev1.1/essentials/LapRace.js';
+import Character from '@assets/js/GameEnginev1.1/essentials/Character.js';
+import SplineBarrier from '@assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
 
 class GameLevelRacing {
   static displayName = "WinterRace";
@@ -14,7 +14,7 @@ class GameLevelRacing {
         class: GameEnvBackground,
         data: {
           name: "Winter Track",
-          src: path + "/images/projects/gamebuilder/templates/racing/Winter_Track.png"
+          src: path + "/images/projects/gamify/racing/Winter_Track.png"
         }
       },
       {
@@ -22,7 +22,7 @@ class GameLevelRacing {
         data: {
           id: "car-1",
           name: "Red Car",
-          src: path + "/images/projects/gamebuilder/templates/racing/Directions_red_car.png",
+          src: path + "/images/projects/gamify/racing/Directions_red_car.png",
           SCALE_FACTOR: 10,
           STEP_FACTOR: 1100,
           heading: Math.PI / 2,
@@ -41,7 +41,7 @@ class GameLevelRacing {
         data: {
           id: "car-2",
           name: "Blue Car",
-          src: path + "/images/projects/gamebuilder/templates/racing/Directions_blue_car.png",
+          src: path + "/images/projects/gamify/racing/Directions_blue_car.png",
           SCALE_FACTOR: 10,
           STEP_FACTOR: 1100,
           heading: Math.PI / 2,
@@ -59,7 +59,7 @@ class GameLevelRacing {
         class: Character,
         data: {
           id: "obstacle-1",
-          src: path + "/images/projects/gamebuilder/templates/racing/BoxObstacle.png",
+          src: path + "/images/projects/gamify/racing/BoxObstacle.png",
           SCALE_FACTOR: 10,
           INIT_POSITION: { x: 0.71, y: 0.62 },
           pixels: { width: 676, height: 369 },
@@ -71,7 +71,7 @@ class GameLevelRacing {
         class: Character,
         data: {
           id: "obstacle-2",
-          src: path + "/images/projects/gamebuilder/templates/racing/BoxObstacle.png",
+          src: path + "/images/projects/gamify/racing/BoxObstacle.png",
           SCALE_FACTOR: 10,
           INIT_POSITION: { x: 0.13, y: 0.84 },
           pixels: { width: 676, height: 369 },
@@ -83,7 +83,7 @@ class GameLevelRacing {
         class: Character,
         data: {
           id: "obstacle-3",
-          src: path + "/images/projects/gamebuilder/templates/racing/BoxObstacle.png",
+          src: path + "/images/projects/gamify/racing/BoxObstacle.png",
           SCALE_FACTOR: 10,
           INIT_POSITION: { x: 0.25, y: 0.57 },
           pixels: { width: 676, height: 369 },
@@ -95,7 +95,7 @@ class GameLevelRacing {
         class: Character,
         data: {
           id: "obstacle-4",
-          src: path + "/images/projects/gamebuilder/templates/racing/BoxObstacle.png",
+          src: path + "/images/projects/gamify/racing/BoxObstacle.png",
           SCALE_FACTOR: 10,
           INIT_POSITION: { x: 0.2, y: 0.22 },
           pixels: { width: 676, height: 369 },
@@ -107,7 +107,7 @@ class GameLevelRacing {
         class: Character,
         data: {
           id: "obstacle-5",
-          src: path + "/images/projects/gamebuilder/templates/racing/BoxObstacle.png",
+          src: path + "/images/projects/gamify/racing/BoxObstacle.png",
           SCALE_FACTOR: 10,
           INIT_POSITION: { x: 0.64, y: 0.23 },
           pixels: { width: 676, height: 369 },
@@ -119,7 +119,7 @@ class GameLevelRacing {
         class: Character,
         data: {
           id: "obstacle-6",
-          src: path + "/images/projects/gamebuilder/templates/racing/BoxObstacle.png",
+          src: path + "/images/projects/gamify/racing/BoxObstacle.png",
           SCALE_FACTOR: 10,
           INIT_POSITION: { x: 0.14, y: 0.8 },
           pixels: { width: 676, height: 369 },
@@ -131,7 +131,7 @@ class GameLevelRacing {
         class: Character,
         data: {
           id: "obstacle-7",
-          src: path + "/images/projects/gamebuilder/templates/racing/BoxObstacle.png",
+          src: path + "/images/projects/gamify/racing/BoxObstacle.png",
           SCALE_FACTOR: 10,
           INIT_POSITION: { x: 0.28, y: 0.59 },
           pixels: { width: 676, height: 369 },
@@ -143,7 +143,7 @@ class GameLevelRacing {
         class: Character,
         data: {
           id: "obstacle-8",
-          src: path + "/images/projects/gamebuilder/templates/racing/BoxObstacle.png",
+          src: path + "/images/projects/gamify/racing/BoxObstacle.png",
           SCALE_FACTOR: 10,
           INIT_POSITION: { x: 0.17, y: 0.16 },
           pixels: { width: 676, height: 369 },
